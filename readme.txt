@@ -59,7 +59,6 @@ Only a single option, `avi_quiddo_options`, which is removed when the plugin is 
 
 1. ID column in the Posts list table.
 2. Quiddo ID Finder settings page.
-3. ID in the block editor document panel.
 
 == Changelog ==
 
