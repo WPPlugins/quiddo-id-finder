@@ -1,0 +1,46 @@
+.column-avi_id {
+	width: 90px;
+}
+
+.avi-quiddo__copy {
+	display: inline-block;
+	padding: 1px 8px;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+	line-height: 1.6;
+	color: #2c3338;
+	background: #f0f0f1;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+	cursor: pointer;
+}
+
+.avi-quiddo__copy:hover,
+.avi-quiddo__copy:focus {
+	color: #135e96;
+	background: #fff;
+	border-color: #2271b1;
+}
+
+.avi-quiddo__copy.is-copied {
+	color: #fff;
+	background: #00a32a;
+	border-color: #00a32a;
+}
+
+.avi-quiddo__row {
+	color: #50575e;
+}
+
+.avi-quiddo-publish .dashicons {
+	color: #8c8f94;
+}
+
+.avi-quiddo-publish .avi-quiddo__copy {
+	margin-left: 4px;
+}
+
+.avi-quiddo-settings code {
+	margin-left: 4px;
+	font-size: 11px;
+}
